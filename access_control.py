@@ -1,7 +1,8 @@
 
 PERMISSIONS = {
     "admin": {"read", "write", "delete"},
-    "employee": {"read", "write", "delete"},
+    # Employees cannot delete records (least privilege).
+    "employee": {"read", "write"},
     "auditor": {"read"}
 }
 
