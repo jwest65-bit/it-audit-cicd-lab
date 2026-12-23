@@ -1,7 +1,7 @@
 
 PERMISSIONS = {
     "admin": {"read", "write", "delete"},
-    "employee": {"read", "write"},
+    "employee": {"read", "write", "delete"},
     "auditor": {"read"}
 }
 
